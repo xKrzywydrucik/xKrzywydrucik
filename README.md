@@ -3,7 +3,7 @@ Hey, I'm **xKrzywydrucik**! 👋
 I'm a developer from Poland who works both solo and in collaborative team projects.  
 My main focus is building custom **FiveM scripts**, while constantly pushing myself to grow and explore other areas of programming, web development, and game design.
 
-Off-duty: geopolitics, ethnology, strategy/idle games fan & musician.
+Off-duty: geopolitics, ethnology, strategy/idle games fan & musician & thinker.
 ### 🌐 My Socials:
 [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=reddit&logoColor=white)](https://reddit.com/user/Efficient_Tension640) [![X](https://img.shields.io/badge/X-black.svg?logo=x&logoColor=white)](https://x.com/xKrzywydrucik) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=youtube&logoColor=white)](https://www.youtube.com/@xKrzywydrucik)
 
