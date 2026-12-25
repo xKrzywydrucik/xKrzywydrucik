@@ -53,5 +53,5 @@ I'm a developer from Poland working on both solo projects and collaborative team
 ### GitHub Stats
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=xKrzywydrucik&theme=codeSTACKr&hide_border=false" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=ValerieRoyalApple&theme=codeSTACKr&hide_border=false" alt="GitHub Streak" />
 </div>
